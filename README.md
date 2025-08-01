@@ -1,0 +1,1 @@
+# Movement Bot\n\nThis bot connects Telegram with Google Sheets and responds with basic AI-style replies.
